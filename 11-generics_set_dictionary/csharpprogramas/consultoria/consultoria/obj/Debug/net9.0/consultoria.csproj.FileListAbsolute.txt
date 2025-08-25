@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\bin\Debug\net9.0\consultoria.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\bin\Debug\net9.0\consultoria.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\bin\Debug\net9.0\consultoria.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\bin\Debug\net9.0\consultoria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\bin\Debug\net9.0\consultoria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\refint\consultoria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\consultoria.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\consultoria\consultoria\obj\Debug\net9.0\ref\consultoria.dll

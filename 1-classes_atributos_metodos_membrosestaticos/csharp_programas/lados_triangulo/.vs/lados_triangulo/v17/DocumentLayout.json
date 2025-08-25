@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D786CA7-5E4B-4865-98DB-4F4CCB3725B5}|lados_triangulo\\lados_triangulo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo\\lados_triangulo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D786CA7-5E4B-4865-98DB-4F4CCB3725B5}|lados_triangulo\\lados_triangulo.csproj|solutionrelative:lados_triangulo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo\\lados_triangulo\\Program.cs",
+              "RelativeDocumentMoniker": "lados_triangulo\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo\\lados_triangulo\\Program.cs",
+              "RelativeToolTip": "lados_triangulo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T13:08:14.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

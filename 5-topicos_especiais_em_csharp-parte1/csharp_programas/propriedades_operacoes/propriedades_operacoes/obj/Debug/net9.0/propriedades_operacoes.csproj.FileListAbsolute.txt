@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\bin\Debug\net9.0\propriedades_operacoes.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\bin\Debug\net9.0\propriedades_operacoes.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\bin\Debug\net9.0\propriedades_operacoes.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\bin\Debug\net9.0\propriedades_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\bin\Debug\net9.0\propriedades_operacoes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\refint\propriedades_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\propriedades_operacoes.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\propriedades_operacoes\propriedades_operacoes\obj\Debug\net9.0\ref\propriedades_operacoes.dll

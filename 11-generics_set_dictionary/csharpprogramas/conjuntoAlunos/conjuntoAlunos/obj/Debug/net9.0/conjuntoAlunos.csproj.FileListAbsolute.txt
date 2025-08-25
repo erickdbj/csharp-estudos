@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\bin\Debug\net9.0\conjuntoAlunos.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\bin\Debug\net9.0\conjuntoAlunos.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\bin\Debug\net9.0\conjuntoAlunos.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\bin\Debug\net9.0\conjuntoAlunos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\bin\Debug\net9.0\conjuntoAlunos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\refint\conjuntoAlunos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\conjuntoAlunos.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\conjuntoAlunos\conjuntoAlunos\obj\Debug\net9.0\ref\conjuntoAlunos.dll

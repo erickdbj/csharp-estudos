@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\bin\Debug\net9.0\delegate.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\bin\Debug\net9.0\delegate.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\bin\Debug\net9.0\delegate.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\bin\Debug\net9.0\delegate.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\bin\Debug\net9.0\delegate.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\refint\delegate.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\delegate.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegate\delegate\obj\Debug\net9.0\ref\delegate.dll

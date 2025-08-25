@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\bin\Debug\net9.0\StreamWriter.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\bin\Debug\net9.0\StreamWriter.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\bin\Debug\net9.0\StreamWriter.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\bin\Debug\net9.0\StreamWriter.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\bin\Debug\net9.0\StreamWriter.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\refint\StreamWriter.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\StreamWriter.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\StreamWriter\StreamWriter\obj\Debug\net9.0\ref\StreamWriter.dll

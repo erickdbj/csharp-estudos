@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\bin\Debug\net9.0\fatorial-n.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\bin\Debug\net9.0\fatorial-n.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\bin\Debug\net9.0\fatorial-n.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\bin\Debug\net9.0\fatorial-n.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\bin\Debug\net9.0\fatorial-n.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\refint\fatorial-n.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\fatorial-n.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\fatorial-n\fatorial-n\obj\Debug\net9.0\ref\fatorial-n.dll

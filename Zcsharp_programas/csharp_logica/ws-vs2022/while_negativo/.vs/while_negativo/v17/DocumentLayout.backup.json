@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\while_negativo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC7AD7C-B67E-4946-9731-BEDF903C136B}|while_negativo\\while_negativo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\while_negativo\\while_negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC7AD7C-B67E-4946-9731-BEDF903C136B}|while_negativo\\while_negativo.csproj|solutionrelative:while_negativo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\while_negativo\\while_negativo\\Program.cs",
+              "RelativeDocumentMoniker": "while_negativo\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\while_negativo\\while_negativo\\Program.cs",
+              "RelativeToolTip": "while_negativo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T18:58:41.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

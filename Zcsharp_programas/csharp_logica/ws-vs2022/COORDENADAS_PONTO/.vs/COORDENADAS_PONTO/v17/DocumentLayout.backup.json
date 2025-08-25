@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\COORDENADAS_PONTO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9643E391-F328-4D32-BC17-BEE69EF8F26E}|COORDENADAS_PONTO\\COORDENADAS_PONTO.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\coordenadas_ponto\\coordenadas_ponto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9643E391-F328-4D32-BC17-BEE69EF8F26E}|COORDENADAS_PONTO\\COORDENADAS_PONTO.csproj|solutionrelative:coordenadas_ponto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\COORDENADAS_PONTO\\COORDENADAS_PONTO\\Program.cs",
+              "RelativeDocumentMoniker": "COORDENADAS_PONTO\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\COORDENADAS_PONTO\\COORDENADAS_PONTO\\Program.cs",
+              "RelativeToolTip": "COORDENADAS_PONTO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T13:56:43.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

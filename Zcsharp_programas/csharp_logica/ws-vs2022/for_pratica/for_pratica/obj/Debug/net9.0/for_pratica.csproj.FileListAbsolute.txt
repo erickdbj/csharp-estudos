@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\bin\Debug\net9.0\for_pratica.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\bin\Debug\net9.0\for_pratica.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\bin\Debug\net9.0\for_pratica.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\bin\Debug\net9.0\for_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\bin\Debug\net9.0\for_pratica.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\refint\for_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\for_pratica.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\for_pratica\for_pratica\obj\Debug\net9.0\ref\for_pratica.dll

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\bin\Debug\net9.0\reservaHotel.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\bin\Debug\net9.0\reservaHotel.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\bin\Debug\net9.0\reservaHotel.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\bin\Debug\net9.0\reservaHotel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\bin\Debug\net9.0\reservaHotel.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\refint\reservaHotel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\reservaHotel.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\reservaHotel\reservaHotel\obj\Debug\net9.0\ref\reservaHotel.dll

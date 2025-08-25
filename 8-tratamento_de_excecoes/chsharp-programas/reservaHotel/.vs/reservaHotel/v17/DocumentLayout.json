@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\htratamento_de_excecoes\\chsharp-programas\\reservahotel\\reservahotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|solutionrelative:reservahotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\htratamento_de_excecoes\\chsharp-programas\\reservahotel\\reservahotel\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|solutionrelative:reservahotel\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\htratamento_de_excecoes\\chsharp-programas\\reservahotel\\reservahotel\\entities\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30BA0A07-784D-437A-9DD6-BA4DE2CA3573}|reservaHotel\\reservaHotel.csproj|solutionrelative:reservahotel\\entities\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Program.cs",
+              "RelativeDocumentMoniker": "reservaHotel\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Program.cs",
+              "RelativeToolTip": "reservaHotel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T20:33:09.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "reservaHotel\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Entities\\Reservation.cs",
+              "RelativeToolTip": "reservaHotel\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T20:34:48.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Entities\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "reservaHotel\\Entities\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Htratamento_de_excecoes\\chsharp-programas\\reservaHotel\\reservaHotel\\Entities\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "reservaHotel\\Entities\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T19:45:19.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

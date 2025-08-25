@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\bin\Debug\net9.0\motivador.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\bin\Debug\net9.0\motivador.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\bin\Debug\net9.0\motivador.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\bin\Debug\net9.0\motivador.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\bin\Debug\net9.0\motivador.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\refint\motivador.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\motivador.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\motivador\motivador\obj\Debug\net9.0\ref\motivador.dll

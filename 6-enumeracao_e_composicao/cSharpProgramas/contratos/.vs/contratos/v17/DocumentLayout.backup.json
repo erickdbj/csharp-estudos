@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\contratos\\contratos\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|solutionrelative:contratos\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\contratos\\contratos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|solutionrelative:contratos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\contratos\\contratos\\entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|solutionrelative:contratos\\entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\contratos\\contratos\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|solutionrelative:contratos\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\contratos\\contratos\\entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8621E6EC-2B0E-4A1A-9BA9-C10AD89D1A83}|contratos\\contratos.csproj|solutionrelative:contratos\\entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkerLevel.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Enums\\WorkerLevel.cs",
+              "RelativeDocumentMoniker": "contratos\\Entities\\Enums\\WorkerLevel.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Enums\\WorkerLevel.cs",
+              "RelativeToolTip": "contratos\\Entities\\Enums\\WorkerLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T23:59:34.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "contratos\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Department.cs",
+              "RelativeToolTip": "contratos\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T22:40:25.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HourContract.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\HourContract.cs",
+              "RelativeDocumentMoniker": "contratos\\Entities\\HourContract.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\HourContract.cs",
+              "RelativeToolTip": "contratos\\Entities\\HourContract.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T22:39:49.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Worker.cs",
+              "RelativeDocumentMoniker": "contratos\\Entities\\Worker.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Entities\\Worker.cs",
+              "RelativeToolTip": "contratos\\Entities\\Worker.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAywDAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T22:39:40.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Program.cs",
+              "RelativeDocumentMoniker": "contratos\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\contratos\\contratos\\Program.cs",
+              "RelativeToolTip": "contratos\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T22:20:32.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

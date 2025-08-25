@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\bin\Debug\net9.0\negativos.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\bin\Debug\net9.0\negativos.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\bin\Debug\net9.0\negativos.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\bin\Debug\net9.0\negativos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\bin\Debug\net9.0\negativos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\refint\negativos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\negativos.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\negativos\negativos\obj\Debug\net9.0\ref\negativos.dll

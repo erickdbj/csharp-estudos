@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\bin\Debug\net9.0\posto_combustivel.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\bin\Debug\net9.0\posto_combustivel.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\bin\Debug\net9.0\posto_combustivel.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\bin\Debug\net9.0\posto_combustivel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\bin\Debug\net9.0\posto_combustivel.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\refint\posto_combustivel.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\posto_combustivel.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\posto_combustivel\posto_combustivel\obj\Debug\net9.0\ref\posto_combustivel.dll

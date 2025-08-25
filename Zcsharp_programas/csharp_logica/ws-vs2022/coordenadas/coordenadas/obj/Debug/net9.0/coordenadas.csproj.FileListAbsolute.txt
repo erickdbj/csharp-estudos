@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\bin\Debug\net9.0\coordenadas.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\bin\Debug\net9.0\coordenadas.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\bin\Debug\net9.0\coordenadas.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\bin\Debug\net9.0\coordenadas.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\bin\Debug\net9.0\coordenadas.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\refint\coordenadas.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\coordenadas.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\coordenadas\coordenadas\obj\Debug\net9.0\ref\coordenadas.dll

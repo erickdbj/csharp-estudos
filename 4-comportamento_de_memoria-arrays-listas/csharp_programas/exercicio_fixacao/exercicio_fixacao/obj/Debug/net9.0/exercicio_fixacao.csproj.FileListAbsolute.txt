@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\bin\Debug\net9.0\exercicio_fixacao.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\bin\Debug\net9.0\exercicio_fixacao.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\bin\Debug\net9.0\exercicio_fixacao.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\bin\Debug\net9.0\exercicio_fixacao.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\bin\Debug\net9.0\exercicio_fixacao.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\refint\exercicio_fixacao.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\exercicio_fixacao.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\exercicio_fixacao\exercicio_fixacao\obj\Debug\net9.0\ref\exercicio_fixacao.dll

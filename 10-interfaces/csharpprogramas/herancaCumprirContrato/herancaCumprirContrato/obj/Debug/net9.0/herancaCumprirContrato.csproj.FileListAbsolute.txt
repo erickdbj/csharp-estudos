@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\bin\Debug\net9.0\herancaCumprirContrato.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\bin\Debug\net9.0\herancaCumprirContrato.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\bin\Debug\net9.0\herancaCumprirContrato.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\bin\Debug\net9.0\herancaCumprirContrato.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\bin\Debug\net9.0\herancaCumprirContrato.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\refint\herancaCumprirContrato.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\herancaCumprirContrato.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\herancaCumprirContrato\herancaCumprirContrato\obj\Debug\net9.0\ref\herancaCumprirContrato.dll

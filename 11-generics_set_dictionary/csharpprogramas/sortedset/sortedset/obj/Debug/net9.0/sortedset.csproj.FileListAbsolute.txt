@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\bin\Debug\net9.0\sortedset.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\bin\Debug\net9.0\sortedset.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\bin\Debug\net9.0\sortedset.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\bin\Debug\net9.0\sortedset.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\bin\Debug\net9.0\sortedset.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\refint\sortedset.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\sortedset.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\sortedset\sortedset\obj\Debug\net9.0\ref\sortedset.dll

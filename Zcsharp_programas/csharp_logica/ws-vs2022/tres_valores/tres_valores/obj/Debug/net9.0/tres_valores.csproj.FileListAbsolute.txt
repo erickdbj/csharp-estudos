@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\bin\Debug\net9.0\tres_valores.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\bin\Debug\net9.0\tres_valores.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\bin\Debug\net9.0\tres_valores.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\bin\Debug\net9.0\tres_valores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\bin\Debug\net9.0\tres_valores.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\refint\tres_valores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\tres_valores.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\tres_valores\tres_valores\obj\Debug\net9.0\ref\tres_valores.dll

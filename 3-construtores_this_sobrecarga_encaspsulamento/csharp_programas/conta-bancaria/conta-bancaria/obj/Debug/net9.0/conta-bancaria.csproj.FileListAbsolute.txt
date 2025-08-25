@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\bin\Debug\net9.0\conta-bancaria.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\bin\Debug\net9.0\conta-bancaria.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\bin\Debug\net9.0\conta-bancaria.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\bin\Debug\net9.0\conta-bancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\bin\Debug\net9.0\conta-bancaria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\refint\conta-bancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\conta-bancaria.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Bconstrutores_this_sobrecarga_encaspsulamento\csharp_programas\conta-bancaria\conta-bancaria\obj\Debug\net9.0\ref\conta-bancaria.dll

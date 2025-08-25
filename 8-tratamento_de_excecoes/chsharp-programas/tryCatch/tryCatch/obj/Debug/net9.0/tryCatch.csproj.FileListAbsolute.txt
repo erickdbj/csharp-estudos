@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\bin\Debug\net9.0\tryCatch.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\bin\Debug\net9.0\tryCatch.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\bin\Debug\net9.0\tryCatch.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\bin\Debug\net9.0\tryCatch.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\bin\Debug\net9.0\tryCatch.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\refint\tryCatch.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\tryCatch.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\tryCatch\tryCatch\obj\Debug\net9.0\ref\tryCatch.dll

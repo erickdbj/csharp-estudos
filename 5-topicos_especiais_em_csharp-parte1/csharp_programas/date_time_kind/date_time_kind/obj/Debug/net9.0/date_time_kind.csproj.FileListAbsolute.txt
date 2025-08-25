@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\bin\Debug\net9.0\date_time_kind.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\bin\Debug\net9.0\date_time_kind.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\bin\Debug\net9.0\date_time_kind.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\bin\Debug\net9.0\date_time_kind.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\bin\Debug\net9.0\date_time_kind.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\refint\date_time_kind.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\date_time_kind.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\date_time_kind\date_time_kind\obj\Debug\net9.0\ref\date_time_kind.dll

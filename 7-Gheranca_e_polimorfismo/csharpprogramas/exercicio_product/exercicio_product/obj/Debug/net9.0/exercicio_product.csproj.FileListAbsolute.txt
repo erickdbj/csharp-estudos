@@ -1,0 +1,8 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio-product\exercicio-product\obj\Debug\net9.0\exercicio_product.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio-product\exercicio-product\obj\Debug\net9.0\exercicio_product.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio-product\exercicio-product\obj\Debug\net9.0\exercicio_product.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio-product\exercicio-product\obj\Debug\net9.0\exercicio_product.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_product\exercicio_product\obj\Debug\net9.0\exercicio_product.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_product\exercicio_product\obj\Debug\net9.0\exercicio_product.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_product\exercicio_product\obj\Debug\net9.0\exercicio_product.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_product\exercicio_product\obj\Debug\net9.0\exercicio_product.csproj.CoreCompileInputs.cache

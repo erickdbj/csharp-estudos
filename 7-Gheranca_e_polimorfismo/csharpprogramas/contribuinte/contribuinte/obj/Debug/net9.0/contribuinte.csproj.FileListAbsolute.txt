@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\bin\Debug\net9.0\contribuinte.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\bin\Debug\net9.0\contribuinte.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\bin\Debug\net9.0\contribuinte.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\bin\Debug\net9.0\contribuinte.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\bin\Debug\net9.0\contribuinte.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\refint\contribuinte.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\contribuinte.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\contribuinte\contribuinte\obj\Debug\net9.0\ref\contribuinte.dll

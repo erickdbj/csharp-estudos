@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\hashigualdade\\hashigualdade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|solutionrelative:hashigualdade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\hashigualdade\\hashigualdade\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|solutionrelative:hashigualdade\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\hashigualdade\\hashigualdade\\entities\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691B8B93-9E79-44EC-BF48-0B530A6161D0}|hashIgualdade\\hashIgualdade.csproj|solutionrelative:hashigualdade\\entities\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "hashIgualdade\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Entities\\Product.cs",
+              "RelativeToolTip": "hashIgualdade\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T00:40:43.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Entities\\Point.cs",
+              "RelativeDocumentMoniker": "hashIgualdade\\Entities\\Point.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Entities\\Point.cs",
+              "RelativeToolTip": "hashIgualdade\\Entities\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T00:40:30.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Program.cs",
+              "RelativeDocumentMoniker": "hashIgualdade\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\hashIgualdade\\hashIgualdade\\Program.cs",
+              "RelativeToolTip": "hashIgualdade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T00:31:15.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\bin\Debug\net9.0\intervalo_if.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\bin\Debug\net9.0\intervalo_if.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\bin\Debug\net9.0\intervalo_if.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\bin\Debug\net9.0\intervalo_if.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\bin\Debug\net9.0\intervalo_if.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\refint\intervalo_if.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\intervalo_if.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\intervalo_if\intervalo_if\obj\Debug\net9.0\ref\intervalo_if.dll

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\bin\Debug\net9.0\contaBancaria.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\bin\Debug\net9.0\contaBancaria.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\bin\Debug\net9.0\contaBancaria.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\bin\Debug\net9.0\contaBancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\bin\Debug\net9.0\contaBancaria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\refint\contaBancaria.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\contaBancaria.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Htratamento_de_excecoes\chsharp-programas\contaBancaria\contaBancaria\obj\Debug\net9.0\ref\contaBancaria.dll

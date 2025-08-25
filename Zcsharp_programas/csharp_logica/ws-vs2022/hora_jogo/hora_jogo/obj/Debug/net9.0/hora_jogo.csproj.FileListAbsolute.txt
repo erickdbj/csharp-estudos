@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\bin\Debug\net9.0\hora_jogo.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\bin\Debug\net9.0\hora_jogo.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\bin\Debug\net9.0\hora_jogo.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\bin\Debug\net9.0\hora_jogo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\bin\Debug\net9.0\hora_jogo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\refint\hora_jogo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\hora_jogo.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\hora_jogo\hora_jogo\obj\Debug\net9.0\ref\hora_jogo.dll

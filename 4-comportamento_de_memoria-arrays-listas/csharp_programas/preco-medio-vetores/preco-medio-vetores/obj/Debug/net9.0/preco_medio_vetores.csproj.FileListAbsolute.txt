@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\bin\Debug\net9.0\preco_medio_vetores.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\bin\Debug\net9.0\preco_medio_vetores.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\bin\Debug\net9.0\preco_medio_vetores.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\bin\Debug\net9.0\preco_medio_vetores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\bin\Debug\net9.0\preco_medio_vetores.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\refint\preco_medio_vetores.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\preco_medio_vetores.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\preco-medio-vetores\preco-medio-vetores\obj\Debug\net9.0\ref\preco_medio_vetores.dll

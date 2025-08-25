@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\bin\Debug\net9.0\heranca_e_polimorfismo.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\bin\Debug\net9.0\heranca_e_polimorfismo.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\bin\Debug\net9.0\heranca_e_polimorfismo.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\bin\Debug\net9.0\heranca_e_polimorfismo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\bin\Debug\net9.0\heranca_e_polimorfismo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\refint\heranca_e_polimorfismo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\heranca_e_polimorfismo.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\heranca_e_polimorfismo\heranca_e_polimorfismo\obj\Debug\net9.0\ref\heranca_e_polimorfismo.dll

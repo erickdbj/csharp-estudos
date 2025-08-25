@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\funcoes_sintaxe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6490C40B-D4AB-4998-8FB8-B45694664CC4}|funcoes_sintaxe\\funcoes_sintaxe.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\funcoes_sintaxe\\funcoes_sintaxe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6490C40B-D4AB-4998-8FB8-B45694664CC4}|funcoes_sintaxe\\funcoes_sintaxe.csproj|solutionrelative:funcoes_sintaxe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\funcoes_sintaxe\\funcoes_sintaxe\\Program.cs",
+              "RelativeDocumentMoniker": "funcoes_sintaxe\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\csharp_programas\\csharp_logica\\ws-vs2022\\funcoes_sintaxe\\funcoes_sintaxe\\Program.cs*",
+              "RelativeToolTip": "funcoes_sintaxe\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T22:08:40.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

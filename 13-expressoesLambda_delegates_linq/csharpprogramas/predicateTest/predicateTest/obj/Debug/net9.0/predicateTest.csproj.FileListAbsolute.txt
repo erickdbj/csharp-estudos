@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\bin\Debug\net9.0\predicateTest.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\bin\Debug\net9.0\predicateTest.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\bin\Debug\net9.0\predicateTest.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\bin\Debug\net9.0\predicateTest.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\bin\Debug\net9.0\predicateTest.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\refint\predicateTest.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\predicateTest.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\predicateTest\predicateTest\obj\Debug\net9.0\ref\predicateTest.dll

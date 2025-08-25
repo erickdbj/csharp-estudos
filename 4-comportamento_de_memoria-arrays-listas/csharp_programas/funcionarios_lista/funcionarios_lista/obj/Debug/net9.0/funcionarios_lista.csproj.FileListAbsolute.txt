@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\bin\Debug\net9.0\funcionarios_lista.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\bin\Debug\net9.0\funcionarios_lista.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\bin\Debug\net9.0\funcionarios_lista.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\bin\Debug\net9.0\funcionarios_lista.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\bin\Debug\net9.0\funcionarios_lista.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\refint\funcionarios_lista.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\funcionarios_lista.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\funcionarios_lista\funcionarios_lista\obj\Debug\net9.0\ref\funcionarios_lista.dll

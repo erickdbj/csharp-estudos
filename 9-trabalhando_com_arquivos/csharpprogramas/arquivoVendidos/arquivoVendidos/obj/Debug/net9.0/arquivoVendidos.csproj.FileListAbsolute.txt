@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\bin\Debug\net9.0\arquivoVendidos.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\bin\Debug\net9.0\arquivoVendidos.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\bin\Debug\net9.0\arquivoVendidos.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\bin\Debug\net9.0\arquivoVendidos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\bin\Debug\net9.0\arquivoVendidos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\refint\arquivoVendidos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\arquivoVendidos.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\arquivoVendidos\arquivoVendidos\obj\Debug\net9.0\ref\arquivoVendidos.dll

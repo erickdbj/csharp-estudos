@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\bin\Debug\net9.0\par_ou_impart.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\bin\Debug\net9.0\par_ou_impart.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\bin\Debug\net9.0\par_ou_impart.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\bin\Debug\net9.0\par_ou_impart.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\bin\Debug\net9.0\par_ou_impart.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\refint\par_ou_impart.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\par_ou_impart.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\par_ou_impart\par_ou_impart\obj\Debug\net9.0\ref\par_ou_impart.dll

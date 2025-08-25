@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\bin\Debug\net9.0\pedido_pratica.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\bin\Debug\net9.0\pedido_pratica.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\bin\Debug\net9.0\pedido_pratica.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\bin\Debug\net9.0\pedido_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\bin\Debug\net9.0\pedido_pratica.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\refint\pedido_pratica.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\pedido_pratica.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\pedido_pratica\pedido_pratica\obj\Debug\net9.0\ref\pedido_pratica.dll

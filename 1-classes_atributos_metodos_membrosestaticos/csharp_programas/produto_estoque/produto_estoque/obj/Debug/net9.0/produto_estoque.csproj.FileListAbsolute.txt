@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\bin\Debug\net9.0\produto_estoque.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\bin\Debug\net9.0\produto_estoque.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\bin\Debug\net9.0\produto_estoque.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\bin\Debug\net9.0\produto_estoque.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\bin\Debug\net9.0\produto_estoque.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\refint\produto_estoque.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\produto_estoque.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\produto_estoque\produto_estoque\obj\Debug\net9.0\ref\produto_estoque.dll

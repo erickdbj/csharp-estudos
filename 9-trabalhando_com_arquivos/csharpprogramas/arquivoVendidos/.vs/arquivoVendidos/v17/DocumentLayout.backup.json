@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Itrabalhando_com_arquivos\\csharpprogramas\\arquivoVendidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D07BB00-741C-464F-B171-AB1FD078DDEC}|arquivoVendidos\\arquivoVendidos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\itrabalhando_com_arquivos\\csharpprogramas\\arquivovendidos\\arquivovendidos\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D07BB00-741C-464F-B171-AB1FD078DDEC}|arquivoVendidos\\arquivoVendidos.csproj|solutionrelative:arquivovendidos\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D07BB00-741C-464F-B171-AB1FD078DDEC}|arquivoVendidos\\arquivoVendidos.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\itrabalhando_com_arquivos\\csharpprogramas\\arquivovendidos\\arquivovendidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D07BB00-741C-464F-B171-AB1FD078DDEC}|arquivoVendidos\\arquivoVendidos.csproj|solutionrelative:arquivovendidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Itrabalhando_com_arquivos\\csharpprogramas\\arquivoVendidos\\arquivoVendidos\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "arquivoVendidos\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Itrabalhando_com_arquivos\\csharpprogramas\\arquivoVendidos\\arquivoVendidos\\Entities\\Product.cs",
+              "RelativeToolTip": "arquivoVendidos\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T02:02:05.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Itrabalhando_com_arquivos\\csharpprogramas\\arquivoVendidos\\arquivoVendidos\\Program.cs",
+              "RelativeDocumentMoniker": "arquivoVendidos\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Itrabalhando_com_arquivos\\csharpprogramas\\arquivoVendidos\\arquivoVendidos\\Program.cs",
+              "RelativeToolTip": "arquivoVendidos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T21:40:50.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

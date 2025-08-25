@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\bin\Debug\net9.0\hashIgualdade.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\bin\Debug\net9.0\hashIgualdade.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\bin\Debug\net9.0\hashIgualdade.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\bin\Debug\net9.0\hashIgualdade.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\bin\Debug\net9.0\hashIgualdade.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\refint\hashIgualdade.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\hashIgualdade.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\hashIgualdade\hashIgualdade\obj\Debug\net9.0\ref\hashIgualdade.dll

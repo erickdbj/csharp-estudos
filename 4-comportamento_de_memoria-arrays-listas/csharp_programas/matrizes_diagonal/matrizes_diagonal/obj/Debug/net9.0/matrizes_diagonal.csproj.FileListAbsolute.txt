@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\bin\Debug\net9.0\matrizes_diagonal.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\bin\Debug\net9.0\matrizes_diagonal.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\bin\Debug\net9.0\matrizes_diagonal.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\bin\Debug\net9.0\matrizes_diagonal.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\bin\Debug\net9.0\matrizes_diagonal.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\refint\matrizes_diagonal.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\matrizes_diagonal.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\matrizes_diagonal\matrizes_diagonal\obj\Debug\net9.0\ref\matrizes_diagonal.dll

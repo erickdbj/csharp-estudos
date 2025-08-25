@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "altura_pessoas_vetor/1.0.0": {
+        "runtime": {
+          "altura_pessoas_vetor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "altura_pessoas_vetor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

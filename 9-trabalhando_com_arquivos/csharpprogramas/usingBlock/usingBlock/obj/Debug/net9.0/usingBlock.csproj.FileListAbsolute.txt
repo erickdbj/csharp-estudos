@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\bin\Debug\net9.0\usingBlock.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\bin\Debug\net9.0\usingBlock.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\bin\Debug\net9.0\usingBlock.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\bin\Debug\net9.0\usingBlock.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\bin\Debug\net9.0\usingBlock.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\refint\usingBlock.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\usingBlock.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Itrabalhando_com_arquivos\csharpprogramas\usingBlock\usingBlock\obj\Debug\net9.0\ref\usingBlock.dll

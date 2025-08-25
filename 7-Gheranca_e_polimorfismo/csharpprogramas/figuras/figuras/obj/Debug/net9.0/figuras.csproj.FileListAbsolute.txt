@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\bin\Debug\net9.0\figuras.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\bin\Debug\net9.0\figuras.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\bin\Debug\net9.0\figuras.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\bin\Debug\net9.0\figuras.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\bin\Debug\net9.0\figuras.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\refint\figuras.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\figuras.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\figuras\figuras\obj\Debug\net9.0\ref\figuras.dll

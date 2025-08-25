@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\enumeracoes\\enumeracoes\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|solutionrelative:enumeracoes\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\enumeracoes\\enumeracoes\\entities\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|solutionrelative:enumeracoes\\entities\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\enumeracoes\\enumeracoes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0121CC65-F16F-4420-9C8F-399191C6B026}|enumeracoes\\enumeracoes.csproj|solutionrelative:enumeracoes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Entities\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "enumeracoes\\Entities\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Entities\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "enumeracoes\\Entities\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T21:03:30.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "enumeracoes\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Entities\\Order.cs",
+              "RelativeToolTip": "enumeracoes\\Entities\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T21:01:23.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Program.cs",
+              "RelativeDocumentMoniker": "enumeracoes\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\enumeracoes\\enumeracoes\\Program.cs",
+              "RelativeToolTip": "enumeracoes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T20:21:54.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

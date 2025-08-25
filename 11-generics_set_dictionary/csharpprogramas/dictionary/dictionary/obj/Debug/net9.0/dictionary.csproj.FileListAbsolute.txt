@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\bin\Debug\net9.0\dictionary.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\bin\Debug\net9.0\dictionary.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\bin\Debug\net9.0\dictionary.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\bin\Debug\net9.0\dictionary.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\bin\Debug\net9.0\dictionary.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\refint\dictionary.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\dictionary.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionary\dictionary\obj\Debug\net9.0\ref\dictionary.dll

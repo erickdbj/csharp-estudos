@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\bin\Debug\net9.0\cutMethod.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\bin\Debug\net9.0\cutMethod.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\bin\Debug\net9.0\cutMethod.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\bin\Debug\net9.0\cutMethod.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\bin\Debug\net9.0\cutMethod.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\refint\cutMethod.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\cutMethod.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\cutMethod\cutMethod\obj\Debug\net9.0\ref\cutMethod.dll

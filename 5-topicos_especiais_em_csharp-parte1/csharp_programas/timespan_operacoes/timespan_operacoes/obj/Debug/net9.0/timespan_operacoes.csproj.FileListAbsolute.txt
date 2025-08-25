@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\bin\Debug\net9.0\timespan_operacoes.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\bin\Debug\net9.0\timespan_operacoes.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\bin\Debug\net9.0\timespan_operacoes.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\bin\Debug\net9.0\timespan_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\bin\Debug\net9.0\timespan_operacoes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\refint\timespan_operacoes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\timespan_operacoes.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\timespan_operacoes\timespan_operacoes\obj\Debug\net9.0\ref\timespan_operacoes.dll

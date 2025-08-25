@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\bin\Debug\net9.0\lados_triangulo.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\bin\Debug\net9.0\lados_triangulo.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\bin\Debug\net9.0\lados_triangulo.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\bin\Debug\net9.0\lados_triangulo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\bin\Debug\net9.0\lados_triangulo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\refint\lados_triangulo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\lados_triangulo.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\lados_triangulo\lados_triangulo\obj\Debug\net9.0\ref\lados_triangulo.dll

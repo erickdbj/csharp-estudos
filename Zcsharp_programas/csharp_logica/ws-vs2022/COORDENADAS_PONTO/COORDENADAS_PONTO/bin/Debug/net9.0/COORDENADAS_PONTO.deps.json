@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "COORDENADAS_PONTO/1.0.0": {
+        "runtime": {
+          "COORDENADAS_PONTO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "COORDENADAS_PONTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

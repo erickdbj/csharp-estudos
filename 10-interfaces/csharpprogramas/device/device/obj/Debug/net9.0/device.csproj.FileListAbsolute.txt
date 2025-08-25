@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\bin\Debug\net9.0\device.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\bin\Debug\net9.0\device.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\bin\Debug\net9.0\device.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\bin\Debug\net9.0\device.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\bin\Debug\net9.0\device.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\refint\device.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\device.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\device\device\obj\Debug\net9.0\ref\device.dll

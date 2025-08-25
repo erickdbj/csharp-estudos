@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\generics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{617A735F-E6E7-41C1-B8B5-CF22B46B5E4B}|generics\\generics.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{617A735F-E6E7-41C1-B8B5-CF22B46B5E4B}|generics\\generics.csproj|solutionrelative:generics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{617A735F-E6E7-41C1-B8B5-CF22B46B5E4B}|generics\\generics.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\printservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{617A735F-E6E7-41C1-B8B5-CF22B46B5E4B}|generics\\generics.csproj|solutionrelative:generics\\printservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrintService.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\PrintService.cs",
+              "RelativeDocumentMoniker": "generics\\PrintService.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\PrintService.cs",
+              "RelativeToolTip": "generics\\PrintService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T22:37:44.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\Program.cs",
+              "RelativeDocumentMoniker": "generics\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\generics\\generics\\Program.cs",
+              "RelativeToolTip": "generics\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T21:59:46.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

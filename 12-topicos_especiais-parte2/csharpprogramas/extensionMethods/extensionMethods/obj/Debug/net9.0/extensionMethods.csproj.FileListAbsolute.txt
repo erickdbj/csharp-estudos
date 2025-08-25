@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\bin\Debug\net9.0\extensionMethods.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\bin\Debug\net9.0\extensionMethods.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\bin\Debug\net9.0\extensionMethods.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\bin\Debug\net9.0\extensionMethods.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\bin\Debug\net9.0\extensionMethods.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\refint\extensionMethods.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\extensionMethods.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Ltopicos_especiais-parte2\csharpprogramas\extensionMethods\extensionMethods\obj\Debug\net9.0\ref\extensionMethods.dll

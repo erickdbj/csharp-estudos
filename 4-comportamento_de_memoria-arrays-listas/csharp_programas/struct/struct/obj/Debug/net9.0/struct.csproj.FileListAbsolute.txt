@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\bin\Debug\net9.0\struct.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\bin\Debug\net9.0\struct.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\bin\Debug\net9.0\struct.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\bin\Debug\net9.0\struct.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\bin\Debug\net9.0\struct.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\refint\struct.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\struct.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\struct\struct\obj\Debug\net9.0\ref\struct.dll

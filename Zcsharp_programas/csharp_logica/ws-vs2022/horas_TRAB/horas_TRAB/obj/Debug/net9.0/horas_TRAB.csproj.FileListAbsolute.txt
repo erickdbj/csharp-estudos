@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\bin\Debug\net9.0\horas_TRAB.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\bin\Debug\net9.0\horas_TRAB.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\bin\Debug\net9.0\horas_TRAB.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\bin\Debug\net9.0\horas_TRAB.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\bin\Debug\net9.0\horas_TRAB.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\refint\horas_TRAB.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\horas_TRAB.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\horas_TRAB\horas_TRAB\obj\Debug\net9.0\ref\horas_TRAB.dll

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\entities\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\entities\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\fenumeracao_e_composicao\\csharpprogramas\\pedido_pratica\\pedido_pratica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21D3EDAB-6137-4C99-A960-AD55D2EC8167}|pedido_pratica\\pedido_pratica.csproj|solutionrelative:pedido_pratica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "pedido_pratica\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:22:20.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Client.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Entities\\Client.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Client.cs",
+              "RelativeToolTip": "pedido_pratica\\Entities\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:19:06.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Entities\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "pedido_pratica\\Entities\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:18:09.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Product.cs",
+              "RelativeToolTip": "pedido_pratica\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:16:47.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Entities\\Order.cs",
+              "RelativeToolTip": "pedido_pratica\\Entities\\Order.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:20:56.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Program.cs",
+              "RelativeDocumentMoniker": "pedido_pratica\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Fenumeracao_e_composicao\\cSharpProgramas\\pedido_pratica\\pedido_pratica\\Program.cs",
+              "RelativeToolTip": "pedido_pratica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T22:04:53.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\bin\Debug\net9.0\emailCsv.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\bin\Debug\net9.0\emailCsv.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\bin\Debug\net9.0\emailCsv.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\bin\Debug\net9.0\emailCsv.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\bin\Debug\net9.0\emailCsv.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\refint\emailCsv.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\emailCsv.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\emailCsv\emailCsv\obj\Debug\net9.0\ref\emailCsv.dll

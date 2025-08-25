@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\bin\Debug\net9.0\category.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\bin\Debug\net9.0\category.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\bin\Debug\net9.0\category.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\bin\Debug\net9.0\category.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\bin\Debug\net9.0\category.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\refint\category.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\category.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\category\category\obj\Debug\net9.0\ref\category.dll

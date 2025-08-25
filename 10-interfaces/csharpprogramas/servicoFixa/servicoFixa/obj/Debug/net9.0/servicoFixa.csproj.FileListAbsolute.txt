@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\bin\Debug\net9.0\servicoFixa.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\bin\Debug\net9.0\servicoFixa.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\bin\Debug\net9.0\servicoFixa.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\bin\Debug\net9.0\servicoFixa.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\bin\Debug\net9.0\servicoFixa.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\refint\servicoFixa.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\servicoFixa.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\servicoFixa\servicoFixa\obj\Debug\net9.0\ref\servicoFixa.dll

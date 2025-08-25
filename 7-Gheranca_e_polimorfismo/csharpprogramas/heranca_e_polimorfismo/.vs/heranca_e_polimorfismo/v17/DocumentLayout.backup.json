@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|solutionrelative:heranca_e_polimorfismo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|solutionrelative:heranca_e_polimorfismo\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\entities\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|solutionrelative:heranca_e_polimorfismo\\entities\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\entities\\bussinesaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|solutionrelative:heranca_e_polimorfismo\\entities\\bussinesaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\entities\\savingsaccountplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F44913BA-E999-4674-806F-7FD61CF45C9C}|heranca_e_polimorfismo\\heranca_e_polimorfismo.csproj|solutionrelative:heranca_e_polimorfismo\\entities\\savingsaccountplus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Program.cs",
+              "RelativeDocumentMoniker": "heranca_e_polimorfismo\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Program.cs",
+              "RelativeToolTip": "heranca_e_polimorfismo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAADfzN28omwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T00:40:55.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SavingsAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\SavingsAccount.cs",
+              "RelativeDocumentMoniker": "heranca_e_polimorfismo\\Entities\\SavingsAccount.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\SavingsAccount.cs",
+              "RelativeToolTip": "heranca_e_polimorfismo\\Entities\\SavingsAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T00:26:15.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SavingsAccountPlus.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\SavingsAccountPlus.cs",
+              "RelativeDocumentMoniker": "heranca_e_polimorfismo\\Entities\\SavingsAccountPlus.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\SavingsAccountPlus.cs",
+              "RelativeToolTip": "heranca_e_polimorfismo\\Entities\\SavingsAccountPlus.cs",
+              "ViewState": "AgIAAAAAAACQbF9jlQklwAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-02T21:10:18.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BussinesAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\BussinesAccount.cs",
+              "RelativeDocumentMoniker": "heranca_e_polimorfismo\\Entities\\BussinesAccount.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\BussinesAccount.cs",
+              "RelativeToolTip": "heranca_e_polimorfismo\\Entities\\BussinesAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T23:49:23.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "heranca_e_polimorfismo\\Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\heranca_e_polimorfismo\\heranca_e_polimorfismo\\Entities\\Account.cs",
+              "RelativeToolTip": "heranca_e_polimorfismo\\Entities\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-01T23:47:17.628Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

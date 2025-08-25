@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\bin\Debug\net9.0\dictionaryExercicio.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\bin\Debug\net9.0\dictionaryExercicio.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\bin\Debug\net9.0\dictionaryExercicio.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\bin\Debug\net9.0\dictionaryExercicio.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\bin\Debug\net9.0\dictionaryExercicio.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\refint\dictionaryExercicio.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\dictionaryExercicio.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\dictionaryExercicio\dictionaryExercicio\obj\Debug\net9.0\ref\dictionaryExercicio.dll

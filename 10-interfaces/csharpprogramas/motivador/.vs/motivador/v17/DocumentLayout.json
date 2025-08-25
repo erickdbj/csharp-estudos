@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\motivador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{076A6621-1E78-4124-9434-62EFDB6E5491}|motivador\\motivador.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\motivador\\motivador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076A6621-1E78-4124-9434-62EFDB6E5491}|motivador\\motivador.csproj|solutionrelative:motivador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076A6621-1E78-4124-9434-62EFDB6E5491}|motivador\\motivador.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\motivador\\motivador\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076A6621-1E78-4124-9434-62EFDB6E5491}|motivador\\motivador.csproj|solutionrelative:motivador\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\motivador\\motivador\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "motivador\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\motivador\\motivador\\Entities\\Employee.cs",
+              "RelativeToolTip": "motivador\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T00:38:02.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\motivador\\motivador\\Program.cs",
+              "RelativeDocumentMoniker": "motivador\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\motivador\\motivador\\Program.cs",
+              "RelativeToolTip": "motivador\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T00:29:12.993Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

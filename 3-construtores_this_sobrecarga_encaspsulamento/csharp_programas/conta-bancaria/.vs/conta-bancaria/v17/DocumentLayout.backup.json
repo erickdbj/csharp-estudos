@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68E53514-AB53-4CFE-A8F7-2CEC90012362}|conta-bancaria\\conta-bancaria.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68E53514-AB53-4CFE-A8F7-2CEC90012362}|conta-bancaria\\conta-bancaria.csproj|solutionrelative:conta-bancaria\\contabancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68E53514-AB53-4CFE-A8F7-2CEC90012362}|conta-bancaria\\conta-bancaria.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68E53514-AB53-4CFE-A8F7-2CEC90012362}|conta-bancaria\\conta-bancaria.csproj|solutionrelative:conta-bancaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\ContaBancaria.cs",
+              "RelativeDocumentMoniker": "conta-bancaria\\ContaBancaria.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\ContaBancaria.cs*",
+              "RelativeToolTip": "conta-bancaria\\ContaBancaria.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-10T13:26:47.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\Program.cs",
+              "RelativeDocumentMoniker": "conta-bancaria\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\conta-bancaria\\conta-bancaria\\Program.cs",
+              "RelativeToolTip": "conta-bancaria\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-10T13:25:25.248Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

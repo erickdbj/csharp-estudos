@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\bin\Debug\net9.0\exercicio_fixacao_product.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\bin\Debug\net9.0\exercicio_fixacao_product.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\bin\Debug\net9.0\exercicio_fixacao_product.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\bin\Debug\net9.0\exercicio_fixacao_product.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\bin\Debug\net9.0\exercicio_fixacao_product.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\refint\exercicio_fixacao_product.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\exercicio_fixacao_product.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Gheranca_e_polimorfismo\csharpprogramas\exercicio_fixacao_product\exercicio_fixacao_product\obj\Debug\net9.0\ref\exercicio_fixacao_product.dll

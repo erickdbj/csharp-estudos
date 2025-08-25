@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "divisivel_or_not/1.0.0": {
+        "runtime": {
+          "divisivel_or_not.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "divisivel_or_not/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

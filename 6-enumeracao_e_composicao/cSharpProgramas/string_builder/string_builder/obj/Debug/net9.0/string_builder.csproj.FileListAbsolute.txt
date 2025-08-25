@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\bin\Debug\net9.0\string_builder.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\bin\Debug\net9.0\string_builder.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\bin\Debug\net9.0\string_builder.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\bin\Debug\net9.0\string_builder.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\bin\Debug\net9.0\string_builder.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\refint\string_builder.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\string_builder.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\string_builder\string_builder\obj\Debug\net9.0\ref\string_builder.dll

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\bin\Debug\net9.0\contratos.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\bin\Debug\net9.0\contratos.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\bin\Debug\net9.0\contratos.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\bin\Debug\net9.0\contratos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\bin\Debug\net9.0\contratos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\refint\contratos.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\contratos.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Fenumeracao_e_composicao\cSharpProgramas\contratos\contratos\obj\Debug\net9.0\ref\contratos.dll

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\bin\Debug\net9.0\interfaces.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\bin\Debug\net9.0\interfaces.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\bin\Debug\net9.0\interfaces.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\bin\Debug\net9.0\interfaces.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\bin\Debug\net9.0\interfaces.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\refint\interfaces.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\interfaces.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Jinterfaces\csharpprogramas\interfaces\interfaces\obj\Debug\net9.0\ref\interfaces.dll

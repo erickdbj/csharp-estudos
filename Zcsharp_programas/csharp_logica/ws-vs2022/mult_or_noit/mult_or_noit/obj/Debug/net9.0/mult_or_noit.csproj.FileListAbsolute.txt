@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\bin\Debug\net9.0\mult_or_noit.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\bin\Debug\net9.0\mult_or_noit.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\bin\Debug\net9.0\mult_or_noit.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\bin\Debug\net9.0\mult_or_noit.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\bin\Debug\net9.0\mult_or_noit.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\refint\mult_or_noit.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\mult_or_noit.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\mult_or_noit\mult_or_noit\obj\Debug\net9.0\ref\mult_or_noit.dll

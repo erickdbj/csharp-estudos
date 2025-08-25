@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\bin\Debug\net9.0\comecaT.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\bin\Debug\net9.0\comecaT.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\bin\Debug\net9.0\comecaT.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\bin\Debug\net9.0\comecaT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\bin\Debug\net9.0\comecaT.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\refint\comecaT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\comecaT.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comecaT\comecaT\obj\Debug\net9.0\ref\comecaT.dll

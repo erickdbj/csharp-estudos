@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCD88F5-F0A9-4393-92BA-9F959CE6810E}|lados_triangulo_classes\\lados_triangulo_classes.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABCD88F5-F0A9-4393-92BA-9F959CE6810E}|lados_triangulo_classes\\lados_triangulo_classes.csproj|solutionrelative:lados_triangulo_classes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCD88F5-F0A9-4393-92BA-9F959CE6810E}|lados_triangulo_classes\\lados_triangulo_classes.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\triangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABCD88F5-F0A9-4393-92BA-9F959CE6810E}|lados_triangulo_classes\\lados_triangulo_classes.csproj|solutionrelative:lados_triangulo_classes\\triangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Triangulo.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\Triangulo.cs",
+              "RelativeDocumentMoniker": "lados_triangulo_classes\\Triangulo.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\Triangulo.cs",
+              "RelativeToolTip": "lados_triangulo_classes\\Triangulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T12:27:18.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\Program.cs",
+              "RelativeDocumentMoniker": "lados_triangulo_classes\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\classes_atributos_metodos_membrosestaticos\\csharp_programas\\lados_triangulo_classes\\lados_triangulo_classes\\Program.cs",
+              "RelativeToolTip": "lados_triangulo_classes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T12:23:01.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

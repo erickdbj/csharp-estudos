@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\bin\Debug\net9.0\valor_inteiro_for.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\bin\Debug\net9.0\valor_inteiro_for.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\bin\Debug\net9.0\valor_inteiro_for.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\bin\Debug\net9.0\valor_inteiro_for.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\bin\Debug\net9.0\valor_inteiro_for.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\refint\valor_inteiro_for.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\valor_inteiro_for.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\valor_inteiro_for\valor_inteiro_for\obj\Debug\net9.0\ref\valor_inteiro_for.dll

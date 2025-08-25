@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|solutionrelative:contribuinte\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|solutionrelative:contribuinte\\entities\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\entities\\individual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|solutionrelative:contribuinte\\entities\\individual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\entities\\taxpayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D82438E9-E0B8-4798-9B65-0143CD96BAF5}|contribuinte\\contribuinte.csproj|solutionrelative:contribuinte\\entities\\taxpayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Individual.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\Individual.cs",
+              "RelativeDocumentMoniker": "contribuinte\\Entities\\Individual.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\Individual.cs",
+              "RelativeToolTip": "contribuinte\\Entities\\Individual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T17:53:02.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\Company.cs",
+              "RelativeDocumentMoniker": "contribuinte\\Entities\\Company.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\Company.cs",
+              "RelativeToolTip": "contribuinte\\Entities\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T17:55:20.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaxPayer.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\TaxPayer.cs",
+              "RelativeDocumentMoniker": "contribuinte\\Entities\\TaxPayer.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Entities\\TaxPayer.cs",
+              "RelativeToolTip": "contribuinte\\Entities\\TaxPayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T17:51:24.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Program.cs",
+              "RelativeDocumentMoniker": "contribuinte\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Gheranca_e_polimorfismo\\csharpprogramas\\contribuinte\\contribuinte\\Program.cs",
+              "RelativeToolTip": "contribuinte\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T17:32:59.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

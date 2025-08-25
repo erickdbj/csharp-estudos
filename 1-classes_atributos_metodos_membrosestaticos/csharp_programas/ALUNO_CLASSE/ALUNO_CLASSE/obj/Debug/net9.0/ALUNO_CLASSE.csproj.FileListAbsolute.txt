@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\bin\Debug\net9.0\ALUNO_CLASSE.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\bin\Debug\net9.0\ALUNO_CLASSE.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\bin\Debug\net9.0\ALUNO_CLASSE.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\bin\Debug\net9.0\ALUNO_CLASSE.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\bin\Debug\net9.0\ALUNO_CLASSE.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\refint\ALUNO_CLASSE.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ALUNO_CLASSE.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\ALUNO_CLASSE\ALUNO_CLASSE\obj\Debug\net9.0\ref\ALUNO_CLASSE.dll

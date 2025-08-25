@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\bin\Debug\net9.0\topicos_especiais.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\bin\Debug\net9.0\topicos_especiais.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\bin\Debug\net9.0\topicos_especiais.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\bin\Debug\net9.0\topicos_especiais.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\bin\Debug\net9.0\topicos_especiais.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\refint\topicos_especiais.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\topicos_especiais.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Etopicos_especiais_em_csharp-parte1\csharp_programas\topicos_especiais\topicos_especiais\obj\Debug\net9.0\ref\topicos_especiais.dll

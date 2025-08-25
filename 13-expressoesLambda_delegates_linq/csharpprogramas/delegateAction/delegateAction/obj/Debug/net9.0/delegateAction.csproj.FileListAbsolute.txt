@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\bin\Debug\net9.0\delegateAction.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\bin\Debug\net9.0\delegateAction.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\bin\Debug\net9.0\delegateAction.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\bin\Debug\net9.0\delegateAction.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\bin\Debug\net9.0\delegateAction.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\refint\delegateAction.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\delegateAction.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\delegateAction\delegateAction\obj\Debug\net9.0\ref\delegateAction.dll

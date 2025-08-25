@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\bin\Debug\net9.0\raio_circu.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\bin\Debug\net9.0\raio_circu.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\bin\Debug\net9.0\raio_circu.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\bin\Debug\net9.0\raio_circu.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\bin\Debug\net9.0\raio_circu.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\refint\raio_circu.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\raio_circu.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\classes_atributos_metodos_membrosestaticos\csharp_programas\raio_circu\raio_circu\obj\Debug\net9.0\ref\raio_circu.dll

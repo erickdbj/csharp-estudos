@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\bin\Debug\net9.0\gethashcode_equals.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\bin\Debug\net9.0\gethashcode_equals.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\bin\Debug\net9.0\gethashcode_equals.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\bin\Debug\net9.0\gethashcode_equals.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\bin\Debug\net9.0\gethashcode_equals.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\refint\gethashcode_equals.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\gethashcode_equals.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Kgenerics_set_dictionary\csharpprogramas\gethashcode_equals\gethashcode_equals\obj\Debug\net9.0\ref\gethashcode_equals.dll

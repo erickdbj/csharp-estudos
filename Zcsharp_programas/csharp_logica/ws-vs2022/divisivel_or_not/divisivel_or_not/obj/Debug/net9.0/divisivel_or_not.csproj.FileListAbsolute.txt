@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\bin\Debug\net9.0\divisivel_or_not.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\bin\Debug\net9.0\divisivel_or_not.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\bin\Debug\net9.0\divisivel_or_not.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\bin\Debug\net9.0\divisivel_or_not.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\bin\Debug\net9.0\divisivel_or_not.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\refint\divisivel_or_not.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\divisivel_or_not.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\divisivel_or_not\divisivel_or_not\obj\Debug\net9.0\ref\divisivel_or_not.dll

@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\bin\Debug\net9.0\codigo-peca.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\bin\Debug\net9.0\codigo-peca.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\bin\Debug\net9.0\codigo-peca.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\bin\Debug\net9.0\codigo-peca.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\bin\Debug\net9.0\codigo-peca.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\refint\codigo-peca.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\codigo-peca.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\codigo-peca\codigo-peca\obj\Debug\net9.0\ref\codigo-peca.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Etopicos_especiais_em_csharp-parte1\\csharp_programas\\date_time_kind\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C18CDE-3B80-47CA-AA16-3ABBBC107D40}|date_time_kind\\date_time_kind.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\etopicos_especiais_em_csharp-parte1\\csharp_programas\\date_time_kind\\date_time_kind\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C18CDE-3B80-47CA-AA16-3ABBBC107D40}|date_time_kind\\date_time_kind.csproj|solutionrelative:date_time_kind\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Etopicos_especiais_em_csharp-parte1\\csharp_programas\\date_time_kind\\date_time_kind\\Program.cs",
+              "RelativeDocumentMoniker": "date_time_kind\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Etopicos_especiais_em_csharp-parte1\\csharp_programas\\date_time_kind\\date_time_kind\\Program.cs",
+              "RelativeToolTip": "date_time_kind\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T22:35:48.785Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

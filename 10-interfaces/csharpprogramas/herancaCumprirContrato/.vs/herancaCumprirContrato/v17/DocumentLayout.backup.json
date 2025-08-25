@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\entities\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\entities\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\entities\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\entities\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\entities\\abstractshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\entities\\abstractshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\entities\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\entities\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\jinterfaces\\csharpprogramas\\herancacumprircontrato\\herancacumprircontrato\\enums\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3ED7BB-BB92-4529-B3EC-FAB5EC989A5F}|herancaCumprirContrato\\herancaCumprirContrato.csproj|solutionrelative:herancacumprircontrato\\enums\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\IShape.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Entities\\IShape.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\IShape.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Entities\\IShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T23:16:14.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Color.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Enums\\Color.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Enums\\Color.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Enums\\Color.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Enums\\Color.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:52:09.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AbstractShape.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\AbstractShape.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Entities\\AbstractShape.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\AbstractShape.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Entities\\AbstractShape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T23:16:50.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\Rectangle.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Entities\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\Rectangle.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Entities\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:51:40.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\Circle.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Entities\\Circle.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Entities\\Circle.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Entities\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:51:34.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Program.cs",
+              "RelativeDocumentMoniker": "herancaCumprirContrato\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Jinterfaces\\csharpprogramas\\herancaCumprirContrato\\herancaCumprirContrato\\Program.cs",
+              "RelativeToolTip": "herancaCumprirContrato\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T22:16:17.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

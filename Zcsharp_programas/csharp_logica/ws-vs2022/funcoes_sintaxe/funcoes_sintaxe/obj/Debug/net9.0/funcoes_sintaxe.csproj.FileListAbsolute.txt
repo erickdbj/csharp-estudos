@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\bin\Debug\net9.0\funcoes_sintaxe.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\bin\Debug\net9.0\funcoes_sintaxe.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\bin\Debug\net9.0\funcoes_sintaxe.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\bin\Debug\net9.0\funcoes_sintaxe.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\bin\Debug\net9.0\funcoes_sintaxe.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\refint\funcoes_sintaxe.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\funcoes_sintaxe.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\funcoes_sintaxe\funcoes_sintaxe\obj\Debug\net9.0\ref\funcoes_sintaxe.dll

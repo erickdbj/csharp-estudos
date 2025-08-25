@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "heranca_e_polimorfismo", "heranca_e_polimorfismo\heranca_e_polimorfismo.csproj", "{F44913BA-E999-4674-806F-7FD61CF45C9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F44913BA-E999-4674-806F-7FD61CF45C9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F44913BA-E999-4674-806F-7FD61CF45C9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F44913BA-E999-4674-806F-7FD61CF45C9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F44913BA-E999-4674-806F-7FD61CF45C9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD38BEBB-C768-4267-9673-26A691B2F48C}
+	EndGlobalSection
+EndGlobal

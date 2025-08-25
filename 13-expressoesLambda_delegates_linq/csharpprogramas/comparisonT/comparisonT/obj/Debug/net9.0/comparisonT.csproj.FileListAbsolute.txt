@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\bin\Debug\net9.0\comparisonT.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\bin\Debug\net9.0\comparisonT.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\bin\Debug\net9.0\comparisonT.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\bin\Debug\net9.0\comparisonT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\bin\Debug\net9.0\comparisonT.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\refint\comparisonT.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\comparisonT.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\13-expressoesLambda_delegates_linq\csharpprogramas\comparisonT\comparisonT\obj\Debug\net9.0\ref\comparisonT.dll

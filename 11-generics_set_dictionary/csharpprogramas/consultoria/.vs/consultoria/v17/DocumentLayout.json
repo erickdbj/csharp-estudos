@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|solutionrelative:consultoria\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|solutionrelative:consultoria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\services\\calculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E9B77B-D97D-4ABF-B577-E05FBB6DA040}|consultoria\\consultoria.csproj|solutionrelative:consultoria\\services\\calculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "consultoria\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Entities\\Product.cs",
+              "RelativeToolTip": "consultoria\\Entities\\Product.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T01:40:02.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalculationService.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Services\\CalculationService.cs",
+              "RelativeDocumentMoniker": "consultoria\\Services\\CalculationService.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Services\\CalculationService.cs",
+              "RelativeToolTip": "consultoria\\Services\\CalculationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T01:40:29.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Program.cs",
+              "RelativeDocumentMoniker": "consultoria\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Kgenerics_set_dictionary\\csharpprogramas\\consultoria\\consultoria\\Program.cs",
+              "RelativeToolTip": "consultoria\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T01:06:50.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

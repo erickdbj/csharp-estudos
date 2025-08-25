@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75C0A518-E962-456E-B6AC-A7405519B050}|auto-properties\\auto-properties.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75C0A518-E962-456E-B6AC-A7405519B050}|auto-properties\\auto-properties.csproj|solutionrelative:auto-properties\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75C0A518-E962-456E-B6AC-A7405519B050}|auto-properties\\auto-properties.csproj|c:\\users\\erick\\desktop\\c# programa\u00E7\u00E3o orientada a objetos\\bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75C0A518-E962-456E-B6AC-A7405519B050}|auto-properties\\auto-properties.csproj|solutionrelative:auto-properties\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\Produto.cs",
+              "RelativeDocumentMoniker": "auto-properties\\Produto.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\Produto.cs",
+              "RelativeToolTip": "auto-properties\\Produto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA+wC8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T20:40:28.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\Program.cs",
+              "RelativeDocumentMoniker": "auto-properties\\Program.cs",
+              "ToolTip": "C:\\Users\\Erick\\Desktop\\C# Programa\u00E7\u00E3o Orientada a Objetos\\Bconstrutores_this_sobrecarga_encaspsulamento\\csharp_programas\\auto-properties\\auto-properties\\Program.cs",
+              "RelativeToolTip": "auto-properties\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T20:39:46.866Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

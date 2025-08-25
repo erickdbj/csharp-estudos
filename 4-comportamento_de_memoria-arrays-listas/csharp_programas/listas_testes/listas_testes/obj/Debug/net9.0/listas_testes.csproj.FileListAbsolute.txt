@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\bin\Debug\net9.0\listas_testes.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\bin\Debug\net9.0\listas_testes.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\bin\Debug\net9.0\listas_testes.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\bin\Debug\net9.0\listas_testes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\bin\Debug\net9.0\listas_testes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\refint\listas_testes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\listas_testes.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\listas_testes\listas_testes\obj\Debug\net9.0\ref\listas_testes.dll

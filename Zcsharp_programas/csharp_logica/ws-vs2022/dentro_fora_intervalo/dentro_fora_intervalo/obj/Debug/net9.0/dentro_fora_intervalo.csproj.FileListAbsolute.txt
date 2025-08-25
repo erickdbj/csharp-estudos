@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\bin\Debug\net9.0\dentro_fora_intervalo.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\bin\Debug\net9.0\dentro_fora_intervalo.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\bin\Debug\net9.0\dentro_fora_intervalo.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\bin\Debug\net9.0\dentro_fora_intervalo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\bin\Debug\net9.0\dentro_fora_intervalo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\refint\dentro_fora_intervalo.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\dentro_fora_intervalo.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\csharp_programas\csharp_logica\ws-vs2022\dentro_fora_intervalo\dentro_fora_intervalo\obj\Debug\net9.0\ref\dentro_fora_intervalo.dll

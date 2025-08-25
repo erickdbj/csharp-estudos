@@ -1,0 +1,14 @@
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\bin\Debug\net9.0\aluguel_estudantes.exe
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\bin\Debug\net9.0\aluguel_estudantes.deps.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\bin\Debug\net9.0\aluguel_estudantes.runtimeconfig.json
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\bin\Debug\net9.0\aluguel_estudantes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\bin\Debug\net9.0\aluguel_estudantes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.AssemblyInfoInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.AssemblyInfo.cs
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.csproj.CoreCompileInputs.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\refint\aluguel_estudantes.dll
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.pdb
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\aluguel_estudantes.genruntimeconfig.cache
+C:\Users\Erick\Desktop\C# Programação Orientada a Objetos\Dcomportamente_de_memoria-arrays-listas\csharp_programas\aluguel_estudantes\aluguel_estudantes\obj\Debug\net9.0\ref\aluguel_estudantes.dll
